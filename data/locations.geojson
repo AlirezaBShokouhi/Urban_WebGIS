@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "name": "urban_locations",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "name": "Imam Khomeini Hospital Complex",
+        "category": "hospital",
+        "description": "Major teaching hospital providing emergency, surgical and specialty care in central Tehran.",
+        "address": "Keshavarz Boulevard, District 6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.3890, 35.7080]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": {
+        "name": "Milad Hospital",
+        "category": "hospital",
+        "description": "Large public hospital serving northwest Tehran with outpatient and inpatient services.",
+        "address": "Hemmat Highway, District 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.3555, 35.7468]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": {
+        "name": "Shohada-e Tajrish Hospital",
+        "category": "hospital",
+        "description": "Regional hospital in northern Tehran supporting emergency and trauma care.",
+        "address": "Tajrish Square, District 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4302, 35.8046]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": {
+        "name": "University of Tehran",
+        "category": "university",
+        "description": "Iran's oldest modern university and a major academic campus in central Tehran.",
+        "address": "Enghelab Street, District 6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.3957, 35.7022]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "properties": {
+        "name": "Sharif University of Technology",
+        "category": "university",
+        "description": "Leading technical university focused on engineering, science and research.",
+        "address": "Azadi Avenue, District 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.3515, 35.7036]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "properties": {
+        "name": "Amirkabir University of Technology",
+        "category": "university",
+        "description": "Engineering university with a dense urban campus near Hafez Street.",
+        "address": "Hafez Avenue, District 6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4098, 35.7045]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "properties": {
+        "name": "Tehran Metro – Imam Khomeini Station",
+        "category": "transport",
+        "description": "Key interchange station connecting metro lines in the historic city center.",
+        "address": "Imam Khomeini Square, District 12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4160, 35.6900]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "properties": {
+        "name": "Tehran Metro – Valiasr Station",
+        "category": "transport",
+        "description": "Busy public transport hub serving commercial corridors along Valiasr Street.",
+        "address": "Valiasr Street, District 6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4045, 35.7158]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "properties": {
+        "name": "Tehran Bus Terminal – West (Azadi)",
+        "category": "transport",
+        "description": "Major intercity and urban bus terminal adjacent to Azadi Square.",
+        "address": "Azadi Square, District 9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.3378, 35.6997]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "properties": {
+        "name": "Tajrish Bus and Metro Hub",
+        "category": "transport",
+        "description": "Northern Tehran interchange linking metro, BRT and local bus routes.",
+        "address": "Tajrish Square, District 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.4318, 35.7995]
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Urban Web GIS</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">UG</div>
+        <div>
+          <h1>Urban Web GIS</h1>
+          <p>Interactive spatial dashboard for urban facilities</p>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <button class="btn menu-toggle" id="menu-toggle" type="button">Layers</button>
+        <button class="btn btn-primary" id="reset-extent" type="button">
+          Reset map extent
+        </button>
+      </div>
+    </header>
+
+    <div class="app">
+      <aside class="sidebar" id="sidebar">
+        <h2>Project overview</h2>
+        <p>
+          Explore hospitals, universities, and public transportation stations
+          across Tehran. Toggle layers, inspect features, and return to the
+          default city extent at any time.
+        </p>
+
+        <section class="panel">
+          <h3>Map layers</h3>
+          <div class="layer-list">
+            <label class="layer-item">
+              <input type="checkbox" data-layer-toggle="hospital" checked />
+              <span class="swatch swatch-hospital"></span>
+              Hospitals
+            </label>
+            <label class="layer-item">
+              <input type="checkbox" data-layer-toggle="university" checked />
+              <span class="swatch swatch-university"></span>
+              Universities
+            </label>
+            <label class="layer-item">
+              <input type="checkbox" data-layer-toggle="transport" checked />
+              <span class="swatch swatch-transport"></span>
+              Public transportation
+            </label>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>Statistics</h3>
+          <div class="stats">
+            <div class="stat">
+              <strong id="stat-total">0</strong>
+              <span>Mapped locations</span>
+            </div>
+            <div class="stat">
+              <strong id="stat-active">0</strong>
+              <span>Active layers</span>
+            </div>
+          </div>
+          <p class="status" id="data-status">Loading spatial data…</p>
+        </section>
+      </aside>
+
+      <main class="map-wrap">
+        <div id="map" role="application" aria-label="Urban Web GIS map"></div>
+        <aside class="legend" aria-label="Map legend">
+          <h4>Legend</h4>
+          <div class="legend-row">
+            <span class="swatch swatch-hospital"></span> Hospitals
+          </div>
+          <div class="legend-row">
+            <span class="swatch swatch-university"></span> Universities
+          </div>
+          <div class="legend-row">
+            <span class="swatch swatch-transport"></span> Public transportation
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
